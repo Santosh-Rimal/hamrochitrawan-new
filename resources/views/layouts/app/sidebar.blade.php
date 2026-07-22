@@ -16,8 +16,26 @@
                         {{ __('Dashboard') }}
                     </flux:sidebar.item>
 
-                    <flux:sidebar.item icon="newspaper" :href="route('backend.news.create')" :current="request()->routeIs('backend.news.create')" wire:navigate>
+                    <flux:sidebar.item icon="newspaper" :href="route('admin.notices.index')" :current="request()->routeIs('admin.notices.index')" wire:navigate>
                         {{ __('सूचना') }}
+                    </flux:sidebar.item>
+                     <flux:sidebar.item icon="newspaper" :href="route('admin.sliders.index')" :current="request()->routeIs('admin.sliders.index')" wire:navigate>
+                        {{ __('स्लाइडर') }}
+                    </flux:sidebar.item>
+                </flux:sidebar.group>
+
+                <flux:sidebar.group :heading="__('सदस्य व्यवस्थापन')" class="grid">
+                     <flux:sidebar.item icon="user" :href="route('admin.members.index')" :current="request()->routeIs('admin.members.index')" wire:navigate>
+                        {{ __('सदस्य/कर्मचारी सुची') }}
+                    </flux:sidebar.item>
+                </flux:sidebar.group>
+
+                 <flux:sidebar.group :heading="__('लेखा तथा प्रतिवेदन')" class="grid">
+                     <flux:sidebar.item icon="book-open" :href="route('admin.members.index')" :current="request()->routeIs('admin.members.index')" wire:navigate>
+                        {{ __('लेखा व्यवस्थापन') }}
+                    </flux:sidebar.item>
+                    <flux:sidebar.item icon="chart-bar" :href="route('admin.members.index')" :current="request()->routeIs('admin.members.index')" wire:navigate>
+                        {{ __('प्रतिवेदन') }}
                     </flux:sidebar.item>
                 </flux:sidebar.group>
             </flux:sidebar.nav>
